@@ -1,0 +1,23 @@
+{
+  "files": {
+    "BUILD-INFO.json": "ee9ba8a2ad5d71f55e53a67d299febb8b657c1933a831e7f606160ea90288550",
+    "VERSION": "c90c3058290761eb1f40ef36a2febaa5a8933a3f473d817f6803f6069def3050",
+    "kathavan_api/__init__.py": "1e4ff872edfe1200eae2f28771c25d07b3e982930bb0a6ca2b808117293f0029",
+    "kathavan_api/__main__.py": "2c5bd09b73a69673f2b14974e3f4003e3a25dec23f4e71644a2a5cd898482db6",
+    "kathavan_api/app.py": "88023cbf5cfe37fb9963a34dac44af6e97eaa88be301fa406f36b6117e0f8f29",
+    "kathavan_api/catalogue.py": "881b34fdb04d52a3bd31ff7d1a211bc09138ddfe0e2aaa109909e07d63c300d2",
+    "kathavan_api/config.py": "e25b5e3202d2f14959de95010ff35ef5aeefebf367ad29ebbec675febab04948",
+    "kathavan_api/data/catalogue-seed.json": "a2d5951bcd25d2a9b6f9896a1f9c73ba86f6282a478454f09407ea12b2d34e62",
+    "kathavan_api/i18n.py": "dc85e71096b3cbb6cbf36598b3668ece2650705766d4168ef4116a9fc89965ee",
+    "kathavan_api/locale/en.json": "98c20572081b2659f1c4cefdf06da9be38f3b62dfb32c2def754271dde9fdaf2",
+    "kathavan_api/locale/hi.json": "1d164a2173c83b82d592131ca922f132eb996241164b8092ab8606ba59736ba3",
+    "kathavan_api/static/icons/logo.png": "095dc364ffa66492533147525df844573438c4b8f2ed487cb74b63abf92dc420",
+    "kathavan_api/static/icons/pause.png": "311a9249f82f6f530382fa7d2e38297ea49f5f873705509aab0156dd2e0c49f3",
+    "kathavan_api/static/icons/play.png": "43908426e707caaee97d6eef0f206cd5dc7f06fcb9f472a323e28141202682bd",
+    "kathavan_api/static/player.css": "2288453faee8c38115265c8ab32eb15b2a0ff0fb3cb22f3686c67336b7c72543",
+    "kathavan_api/static/player.js": "552276e27f6401c31b00fa71c50ac218ca29ef2388d639addd5229485ffed29c",
+    "kathavan_api/templates/error.html": "569a86c3669b4f0bce1636a4fb095591411b102e3c62345f366c54d676c6b38c",
+    "kathavan_api/templates/index.html": "a5d7feb376d37ade6b8664fcddd4a77c8ba9c36d36efea424b821ab61cd77209",
+    "kathavan_api/templates/series.html": "5ffae9d9a0e144a83cd12c54417506228e4ae647ab49a357430befa13adb7ffc"
+  }
+}

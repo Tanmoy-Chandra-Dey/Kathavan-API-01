@@ -1,0 +1,6 @@
+{
+  "debug": true,
+  "page_size": 5,
+  "cdn_base": "http://127.0.0.1:9000/audio",
+  "note": "Local development only. Turns on debug mode. Must never be shipped."
+}

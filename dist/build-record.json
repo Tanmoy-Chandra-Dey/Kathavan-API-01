@@ -1,0 +1,10 @@
+{
+  "artefact": "kathavan-api-2.15.0.tar.gz",
+  "build_id": "6d5a346a-2d5a-4f73-90fd-e70d524420e2",
+  "builder": "tanmoychandradey@Tanmoys-Mac-mini.local",
+  "built_at": "2026-12-29T23:05:09+10:00",
+  "git_commit": "c2286b0c1726313538ef13923f76d4e37cbb9b75",
+  "python": "3.14.3 (v3.14.3:323c59a5e34, Feb  3 2026, 11:41:37) [Clang 16.0.0 (clang-1600.0.26.6)]",
+  "sha256": "3971a0e875875b24cbb4a278239cfa13bbc6ae70ee36d813bf3d6812e7f4892c",
+  "source_root": "/Users/tanmoychandradey/Downloads/kathavan-api-repro"
+}

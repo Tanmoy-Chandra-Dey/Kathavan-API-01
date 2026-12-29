@@ -1,0 +1,37 @@
+[build A] building in /tmp/task/kathavan-api-repro/.repro-tmp/a/kathavan-api
+[build A] TZ=UTC PYTHONHASHSEED=11
+[build A]   built dist/kathavan-api-2.15.0.tar.gz
+[build A]   sha256 735661a4e96241d992920bd9fcc02e32a921595ca3bb655eea647c519dd7d273
+[build B] building in /tmp/task/kathavan-api-repro/.repro-tmp/second-machine/checkouts/2026/kathavan-api
+[build B] TZ=Asia/Kolkata PYTHONHASHSEED=4242
+[build B]   built dist/kathavan-api-2.15.0.tar.gz
+[build B]   sha256 879dab2e82857da2e85eb3f91688a6dca38563bf0f84cf393d4cc5cc3c2d6734
+
+A sha256 735661a4e96241d992920bd9fcc02e32a921595ca3bb655eea647c519dd7d273  kathavan-api-2.15.0.tar.gz
+B sha256 879dab2e82857da2e85eb3f91688a6dca38563bf0f84cf393d4cc5cc3c2d6734  kathavan-api-2.15.0.tar.gz
+
+WARNING: the artefact contains files that git ignores. They exist only on this
+machine, so a CI build from the repository will not contain them:
+    config/local-overrides.json
+    src/kathavan_api/__pycache__/__init__.cpython-313.pyc
+    src/kathavan_api/__pycache__/__main__.cpython-313.pyc
+    src/kathavan_api/__pycache__/app.cpython-313.pyc
+    src/kathavan_api/__pycache__/catalogue.cpython-313.pyc
+    src/kathavan_api/__pycache__/config.cpython-313.pyc
+    src/kathavan_api/__pycache__/i18n.cpython-313.pyc
+
+RESULT: DIFFERENT
+  - gzip header mtime: 1798549439 (2026-12-29 13:03:59 UTC) vs 1798549441 (2026-12-29 13:04:01 UTC)
+  - member order differs: position 1 is kathavan-api-2.15.0/src/kathavan_api/__main__.py in A but kathavan-api-2.15.0/build.py in B
+  - mode differs in 24 of 37 common members, e.g. kathavan-api-2.15.0/src/kathavan_api/__main__.py: '0o644' vs '0o664'
+  - mtime differs in 37 of 37 common members, e.g. kathavan-api-2.15.0/src/kathavan_api/__main__.py: 2026-12-29 13:03:59 UTC vs 2026-12-29 16:04:16 UTC (fractional seconds are also stored in PAX 'mtime' records)
+  - size differs in 7 of 37 common members, e.g. kathavan-api-2.15.0/src/kathavan_api/__pycache__/app.cpython-313.pyc: 5892 vs 5920
+  - content differs in 8 of 37 common members:
+    kathavan-api-2.15.0/BUILD-INFO.json: JSON keys with different values: build_id, built_at, source_root
+    kathavan-api-2.15.0/MANIFEST.json: JSON keys with different values: files
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/__init__.cpython-313.pyc: binary content differs
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/__main__.cpython-313.pyc: binary content differs
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/app.cpython-313.pyc: binary content differs
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/catalogue.cpython-313.pyc: binary content differs
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/config.cpython-313.pyc: binary content differs
+    kathavan-api-2.15.0/src/kathavan_api/__pycache__/i18n.cpython-313.pyc: binary content differs
